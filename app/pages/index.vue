@@ -51,8 +51,8 @@ useSeoMeta({
       <LandingWorkExperience :page="page" />
     </UPageSection>
 
-    <LandingBlog :page="page" />
     <LandingCompanyIconviewer :page="page" />
+    <LandingBlog :page="page" />
     <!-- <LandingTestimonials :page="page" /> -->
     <LandingFAQ :page="page" />
   </UPage>

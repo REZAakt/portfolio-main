@@ -17,7 +17,7 @@ platform: 'Web application'
 
 image: /images/projects/virasanaat/1.webp
 
-url: 'working'
+url: 'https://virasanat.hsp24.com/'
 
 tags: ['Web Application', 'User Management', 'Monitoring', 'Industrial', 'Reporting']
 

@@ -17,7 +17,7 @@ platform: 'وب‌اپ'
 
 image: /images/projects/virasanaat/1.webp
 
-url: 'working'
+url: 'https://virasanat.hsp24.com/'
 
 tags: ['وب اپلیکیشن', 'مدیریت کاربران', 'مانیتورینگ', 'صنعتی', 'گزارش‌گیری']
 

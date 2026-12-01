@@ -62,6 +62,22 @@ experience:
         url: 'https://nuxt.com'
         color: '#00DC82'
 
+    - position: 'AutoM Diagnostics'
+      date: '2024 - Present'
+      company:
+        name: 'OBD-II / CAN'
+        logo: 'i-lucide-car-front'
+        url: 'https://en.wikipedia.org/wiki/On-board_diagnostics'
+        color: '#3B82F6'
+
+    - position: 'Flutter'
+      date: '2023 - Present'
+      company:
+        name: 'Flutter'
+        logo: 'i-simple-icons-flutter'
+        url: 'https://flutter.dev'
+        color: '#12569c'
+
     - position: 'Web Applications'
       date: '2022 - Present'
       company:
@@ -78,12 +94,12 @@ experience:
         url: 'https://learn.microsoft.com/windows/apps/winui/'
         color: '#0078D4'
 
-    - position: 'Industrial Software'
-      date: '2022 - 2024'
+    - position: 'Device'
+      date: '2022 - Present'
       company:
-        name: 'Modbus / QF'
+        name: 'Modbus / USB / BT'
         logo: 'i-lucide-cpu'
-        url: 'https://www.modbus.org/modbus-specifications'
+        url: 'https://www.modbus.org/'
         color: '#F59E0B'
 
     - position: 'Desktop Apps'

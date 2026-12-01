@@ -52,7 +52,7 @@ about:
 
     مسیر من از دات‌نت و نرم‌افزارهای دسکتاپ شروع شد و بعد به ساخت وب‌اپلیکیشن با Blazor و Nuxt رسید. طراحی هم از کودکی بخشی از دنیای من بوده؛ از نقاشی و طراحی صنعتی تا طراحی رابط کاربری. برای همین در پروژه‌ها، UX را فقط یک بخش ظاهری نمی‌بینم؛ برایم مهمه کاربر موقع استفاده از نرم‌افزار حس خوبی داشته باشه و بدون پیچیدگی، به چیزی که نیاز داره برسه.
 experience:
-  title: 'مهارت‌ها و تکنولوژی‌ها'
+  title: 'مهارت‌ها و فناوری‌ها'
   items:
     - position: 'وب مدرن'
       date: '2025 - اکنون'
@@ -62,6 +62,22 @@ experience:
         url: 'https://nuxt.com'
         color: '#00DC82'
 
+    - position: 'دیاگ خودرو'
+      date: '2024 - اکنون'
+      company:
+        name: 'OBD-II / CAN'
+        logo: 'i-lucide-car-front'
+        url: 'https://en.wikipedia.org/wiki/On-board_diagnostics'
+        color: '#3B82F6'
+
+    - position: 'فلاتر'
+      date: '2023 - اکنون'
+      company:
+        name: 'Flutter'
+        logo: 'i-simple-icons-flutter'
+        url: 'https://flutter.dev'
+        color: '#12569c'
+
     - position: 'وب‌اپلیکیشن'
       date: '2022 - اکنون'
       company:
@@ -70,7 +86,7 @@ experience:
         url: 'https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor'
         color: '#512BD4'
 
-    - position: 'ویندوز11'
+    - position: 'اپلیکیشن ویندوز'
       date: '2022 - اکنون'
       company:
         name: 'WinUI'
@@ -78,15 +94,15 @@ experience:
         url: 'https://learn.microsoft.com/windows/apps/winui/'
         color: '#0078D4'
 
-    - position: 'صنعتی'
-      date: '2022 - 2024'
+    - position: 'دستگاه'
+      date: '2022 - اکنون'
       company:
-        name: 'Modbus / QF'
+        name: 'Modbus / USB / BT'
         logo: 'i-lucide-cpu'
-        url: 'https://www.modbus.org/modbus-specifications'
+        url: 'https://www.modbus.org/'
         color: '#F59E0B'
 
-    - position: 'دسکتاپ'
+    - position: 'اپلیکیشن دسکتاپ'
       date: '2020 - اکنون'
       company:
         name: 'WPF'
@@ -109,6 +125,7 @@ experience:
         logo: 'i-lucide-pen-tool'
         url: '#'
         color: '#EC4899'
+
 testimonials:
   - quote: 'رویکرد رضا در طراحی تجربه کاربری محصول ما را کاملا متحول کرد. او توانایی کمیابی در ایجاد تعادل بین ظاهر تمیز و سادگی کاربردی دارد. بازطراحی فقط ظاهر محصول را بهتر نکرد؛ استفاده از آن را آسان‌تر کرد و اصطکاک تجربه کاربری را کاهش داد.'
     author:
