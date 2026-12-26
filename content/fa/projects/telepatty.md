@@ -29,6 +29,10 @@ details:
 media:
   - type: video
 
+    src: /images/projects/telepatty/2v.mp4
+
+  - type: video
+
     src: /images/projects/telepatty/1v.webm
 
   - type: image
