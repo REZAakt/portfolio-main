@@ -1,7 +1,7 @@
 ---
 title: 'Telepatty'
 
-description: 'A serverless messenger that keeps the user's identity and conversation history on their own device; offline messages are delivered through encrypted public relays, and live chat and file transfer go through a direct connection between the two browsers.'
+description: 'A serverless messenger that keeps the user''s identity and conversation history on their own device; offline messages are delivered through encrypted public relays, and live chat and file transfer go through a direct connection between the two browsers.'
 
 date: 2026-09-20
 
